@@ -1,0 +1,79 @@
+#!/bin/sh
+
+if [ "$#" -ne 3 ]; then
+    echo ""
+    echo "Usage: ./trriprunscript <suite> <benchmark> <repl_policy>"
+    echo "    (suite) benchmarks: "
+    echo "      -- (SPEC) bzip2 gcc mcf hmmer sjeng libquantum xalancbmk milc cactusADM leslie3d namd soplex calculix lbm"
+    echo "      -- (PARSEC) blackscholes bodytrack canneal dedup fluidanimate freqmine streamcluster swaptions x264"
+    echo "    repl_policy: LRU LFU SRRIP TRRIP"
+else
+    suite=$1
+    bench=$2
+    repl=$3
+    
+    if [ "$suite" = "SPEC" ]; then
+        mkdir -p outputs/$repl/${bench}
+        mkdir -p outputs/SRRIP/${bench}
+        
+        if [ "$repl" = "TRRIP" ]; then
+            echo "=== Two-pass TRRIP execution for ${bench} ==="
+            
+            # PASS 1: Run with SRRIP to collect temperature profile
+            echo "[Pass 1] Running with SRRIP to collect temperature profile..."
+            ./build/opt/zsim configs/trrip/SRRIP/${bench}.cfg > outputs/SRRIP/${bench}/${bench}.log 2>&1
+            
+            # Check if profile was generated
+            if [ ! -f "pc_profile.txt" ]; then
+                echo "ERROR: pc_profile.txt not generated!"
+                exit 1
+            fi
+            
+            echo "TRRIP two-pass execution started for ${bench}"
+
+            # PASS 2: Run with TRRIP using the temperature profile
+            echo "[Pass 2] Running with TRRIP using temperature profile..."
+            ./build/opt/zsim configs/trrip/$repl/${bench}.cfg > outputs/$repl/${bench}/${bench}.log 2>&1 
+            
+            # Move profile for record-keeping
+            mv pc_profile.txt outputs/$repl/${bench}/pc_profile.txt
+        else
+            # Standard single-pass execution for LRU/LFU/SRRIP
+            echo "./build/opt/zsim configs/trrip/$repl/${bench}.cfg > outputs/$repl/${bench}/${bench}.log 2>&1"
+            ./build/opt/zsim configs/trrip/$repl/${bench}.cfg > outputs/$repl/${bench}/${bench}.log 2>&1 
+        fi
+        
+    elif [ "$suite" = "PARSEC" ]; then
+        mkdir -p outputs/$repl/${bench}_8c_simlarge
+        mkdir -p outputs/SRRIP/${bench}_8c_simlarge
+        
+        if [ "$repl" = "TRRIP" ]; then
+            echo "=== Two-pass TRRIP execution for ${bench} ==="
+            
+            # PASS 1: Run with SRRIP to collect temperature profile
+            echo "[Pass 1] Running with SRRIP to collect temperature profile..."
+            ./build/opt/zsim configs/trrip/SRRIP/${bench}_8c_simlarge.cfg > outputs/SRRIP/${bench}_8c_simlarge/${bench}.log 2>&1
+            
+            # Check if profile was generated
+            if [ ! -f "pc_profile.txt" ]; then
+                echo "ERROR: pc_profile.txt not generated!"
+                exit 1
+            fi
+            
+            echo "TRRIP two-pass execution started for ${bench}"
+            
+            # PASS 2: Run with TRRIP using the temperature profile
+            echo "[Pass 2] Running with TRRIP using temperature profile..."
+            ./build/opt/zsim configs/trrip/$repl/${bench}_8c_simlarge.cfg > outputs/$repl/${bench}_8c_simlarge/${bench}.log 2>&1 
+            
+            # Move profile for record-keeping
+            mv pc_profile.txt outputs/$repl/${bench}_8c_simlarge/pc_profile.txt
+        else
+            # Standard single-pass execution for LRU/LFU/SRRIP
+            echo "./build/opt/zsim configs/trrip/$repl/${bench}_8c_simlarge.cfg > outputs/$repl/${bench}_8c_simlarge/${bench}.log 2>&1"
+            ./build/opt/zsim configs/trrip/$repl/${bench}_8c_simlarge.cfg > outputs/$repl/${bench}_8c_simlarge/${bench}.log 2>&1 
+        fi
+    else
+        echo "No such benchmark suite, please specify SPEC or PARSEC"
+    fi
+fi

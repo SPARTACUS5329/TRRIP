@@ -1,0 +1,173 @@
+[H] Starting zsim, built Sat Dec  6 01:16:53 CST 2025 (rev no git repo)
+[H] Creating global segment, 1024 MBs
+[H] Global segment shmid = 12222504
+[H] Deadlock detection ON
+[S 0] Started instance
+[S 0] Started RR scheduler, quantum=10000 phases
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+[S 0] mem-0: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-0: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-1: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-1: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-2: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-2: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-3: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-3: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] Hierarchy: [ l1i-0 l1d-0 ] -> l2-0
+[S 0] Hierarchy: [ l1i-1 l1d-1 ] -> l2-1
+[S 0] Hierarchy: [ l1i-2 l1d-2 ] -> l2-2
+[S 0] Hierarchy: [ l1i-3 l1d-3 ] -> l2-3
+[S 0] Hierarchy: [ l2-0 l2-1 l2-2 l2-3 ] -> l3-0b0..l3-0b3
+[S 0] PC profile will be written to: pc_profile.txt
+[S 0] Initialized system
+Hot basic blocks:
+101e8
+11a21
+11a22
+11a23
+101e4
+11a29
+101ed
+101ee
+[S 0] HDF5 backend: Opening ./outputs/TRRIP/swaptions_8c_simlarge/zsim.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 147 records/write
+[S 0] HDF5 backend: Opening ./outputs/TRRIP/swaptions_8c_simlarge/zsim-ev.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 19 records/write
+[S 0] HDF5 backend: Opening ./outputs/TRRIP/swaptions_8c_simlarge/zsim-cmp.h5
+[S 0] HDF5 backend: Created table, 3160 bytes/record, 1 records/write
+[S 0] Initialization complete
+[H] Attached to global heap
+[S 0] Started process, PID 1014694
+[S 0] procMask: 0x0
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 0
+[S 0] vDSO info initialized
+[S 0] FF thread 0 starting
+[S 0] Started contention simulation thread 0
+[S 0] Started scheduler watchdog thread
+[S 0] FF control Thread TID 1014753
+PARSEC Benchmark Suite Version 2.1
+[HOOKS] PARSEC Hooks Version 1.2
+Number of Simulations: 20000,  Number of threads: 8 Number of swaptions: 64
+[HOOKS] Entering ROI
+[S 0] ROI_BEGIN, exiting fast-forward
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 1
+[S 0] Thread 0 starting
+[S 0] Thread 4 starting
+[S 0] Thread 5 starting
+[S 0] Thread 6 starting
+[S 0] Thread 7 starting
+[S 0] Thread 8 starting
+[S 0] Thread 9 starting
+[S 0] Thread 10 starting
+[S 0] Thread 11 starting
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/0] futex (202) @ 0x47a622
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x47a622 | arg0 0x7fffe47a79d0 arg1 0x0
+[S 0] [4] Internal exception detected:
+[S 0] [6] Internal exception detected:
+[S 0] [4]  Code: 1
+[S 0] [6]  Code: 1
+[S 0] [4]  Address: 0x7ffff6f4ea5c
+[S 0] [6]  Address: 0x7ffff6f4ea5c
+[S 0] [4]  Description: Exception Code: ACCESS_INVALID_ADDRESS. Exception Address = 0x7ffff6f4ea5c. Access Type: UNKNOWN. Access Address = 0x7fffe485c808
+[S 0] [6]  Description: Exception Code: ACCESS_INVALID_ADDRESS. Exception Address = 0x7ffff6f4ea5c. Access Type: UNKNOWN. Access Address = 0x7fffe485cf50
+[S 0] [4]  Caused by invalid access to address 0x7fffe485c808
+[S 0] [6]  Caused by invalid access to address 0x7fffe485cf50
+[S 0] [4] Internal exception detected:
+[S 0] [4]  Code: 1
+[S 0] [4]  Address: 0x7ffff7fcd966
+[S 0] [4]  Description: Exception Code: ACCESS_INVALID_ADDRESS. Exception Address = 0x7ffff7fcd966. Access Type: UNKNOWN. Access Address = 0x00000031c
+[S 0] [4]  Caused by invalid access to address 0x31c
+[S 0] [6] Backtrace (17/40 max frames)
+[S 0] [4] Backtrace (29/40 max frames)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:1394 / InternalExceptionHandler(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::PHYSICAL_CONTEXT*, void*)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:1394 / InternalExceptionHandler(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::PHYSICAL_CONTEXT*, void*)
+[S 0] [6]  :? / LEVEL_PINCLIENT::IEH_CALLBACKS::NotifyInternalException(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::CONTEXT*)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL19InternalHandlerSyncEiPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTEPPKNS_14SCT_ATTRIBUTESEPNS_5PCTXTEPj+0x444) [0x3043a9454]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL20HandlePhysicalSignalEPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTE+0x124) [0x3043aa1f4]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN5PINVM28SIGNAL_DETAILS_LINUX_INTEL6415InternalHandlerEiPN7BARECRT8SIGXINFOEPv+0xe8) [0x304438c88]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(BARECRT_SigReturnRt+0) [0x30446603c]
+[S 0] [4]  :? / LEVEL_PINCLIENT::IEH_CALLBACKS::NotifyInternalException(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::CONTEXT*)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL19InternalHandlerSyncEiPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTEPPKNS_14SCT_ATTRIBUTESEPNS_5PCTXTEPj+0x444) [0x3043a9454]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL20HandlePhysicalSignalEPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTE+0x124) [0x3043aa1f4]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN5PINVM28SIGNAL_DETAILS_LINUX_INTEL6415InternalHandlerEiPN7BARECRT8SIGXINFOEPv+0xe8) [0x304438c88]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(BARECRT_SigReturnRt+0) [0x30446603c]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(+0xc966) [0x7ffff7fcd966]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(_dl_catch_exception+0x85) [0x7ffff7fc3445]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(+0xbf9a) [0x7ffff7fccf9a]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(_dl_catch_exception+0x85) [0x7ffff7fc3445]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(+0xc3ff) [0x7ffff7fcd3ff]
+[S 0] [4]  /lib64/libc.so.6(+0x156a41) [0x7ffff7956a41]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(_dl_catch_exception+0x85) [0x7ffff7fc3445]
+[S 0] [4]  /lib64/ld-linux-x86-64.so.2(+0x2593) [0x7ffff7fc3593]
+[S 0] [4]  /lib64/libc.so.6(+0x1569a0) [0x7ffff79569a0]
+[S 0] [4]  /lib64/libc.so.6(+0x156b87) [0x7ffff7956b87]
+[S 0] [4]  /lib64/libc.so.6(__libc_unwind_link_get+0x51) [0x7ffff790e141]
+[S 0] [4]  /lib64/libc.so.6(__backtrace+0x27) [0x7ffff791b4e7]
+[S 0] [6]  /usr/include/c++/11/bits/hashtable.h:1833 / std::_Hashtable<unsigned long, std::pair<unsigned long const, unsigned long>, std::allocator<std::pair<unsigned long const, unsigned long> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_find_before_node(unsigned long, unsigned long const&, unsigned long) const
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:1394 / InternalExceptionHandler(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::PHYSICAL_CONTEXT*, void*)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/cache.cpp:68 / Cache::access(MemReq&)
+[S 0] [4]  :? / LEVEL_PINCLIENT::IEH_CALLBACKS::NotifyInternalException(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::CONTEXT*)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL19InternalHandlerSyncEiPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTEPPKNS_14SCT_ATTRIBUTESEPNS_5PCTXTEPj+0x444) [0x3043a9454]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL20HandlePhysicalSignalEPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTE+0x124) [0x3043aa1f4]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN5PINVM28SIGNAL_DETAILS_LINUX_INTEL6415InternalHandlerEiPN7BARECRT8SIGXINFOEPv+0xe8) [0x304438c88]
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(BARECRT_SigReturnRt+0) [0x30446603c]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/coherence_ctrls.cpp:109 / MESIBottomCC::processAccess(unsigned long, unsigned int, AccessType, unsigned long, unsigned int, unsigned int)
+[S 0] [4]  /usr/include/c++/11/bits/hashtable.h:1833 / std::_Hashtable<unsigned long, std::pair<unsigned long const, unsigned long>, std::allocator<std::pair<unsigned long const, unsigned long> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_find_before_node(unsigned long, unsigned long const&, unsigned long) const
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/coherence_ctrls.h:366 / MESICC::processAccess(MemReq const&, int, unsigned long, unsigned long*)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/cache.cpp:68 / Cache::access(MemReq&)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/cache.cpp:110 / Cache::access(MemReq&)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/filter_cache.h:138 / FilterCache::replace(unsigned long, unsigned int, bool, unsigned long)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/coherence_ctrls.cpp:109 / MESIBottomCC::processAccess(unsigned long, unsigned int, AccessType, unsigned long, unsigned int, unsigned int)
+[S 0] [4]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/ooo_core.cpp:552 / OOOCore::BblFunc(unsigned int, unsigned long, BblInfo*)
+[S 0] [4]  [0x7fffe4d9d0a0]
+C: Tool (or Pin) caused signal 11 at PC 0x7ffff7fcd966
+[H] Child 1014694 done
+[H] Panic on build/opt/zsim_harness.cpp:123: Child 1014694 (idx 0) exit was anomalous, killing simulation

@@ -1,0 +1,144 @@
+Metrics for PARSEC benchmarks
+
+Benchmark,Metric,Value
+blackscholes,CPI,0.9942903268250107
+blackscholes,IPC,1.0057424607490868
+blackscholes,Total Instructions,4062699263
+blackscholes,Overall Miss Rate,0.312660484775247
+blackscholes,Read Miss Rate,0.312660484775247
+blackscholes,Write Miss Rate,0.0
+blackscholes,Total Misses,174267162.0
+blackscholes,MPKI for LLC,42.89442824062658
+fluidanimate,CPI,0.8390720509026112
+fluidanimate,IPC,1.191792765501216
+fluidanimate,Total Instructions,5000021373
+fluidanimate,Overall Miss Rate,0.06961412615716236
+fluidanimate,Read Miss Rate,0.06961412615716236
+fluidanimate,Write Miss Rate,0.0
+fluidanimate,Total Misses,69162157.0
+fluidanimate,MPKI for LLC,13.832372272141486
+
+
+
+Mean CPI, 0.9166811888638109
+Mean IPC, 1.0987676131251514
+Mean Total Instructions, 4531360318.0
+Mean Overall Miss Rate, 0.19113730546620467
+Mean Read Miss Rate, 0.19113730546620467
+Mean Write Miss Rate, 0.0
+Mean Total Misses, 121714659.5
+Mean MPKI for LLC, 28.363400256384033
+
+
+
+
+
+
+Metrics for SPEC benchmarks
+
+Benchmark,Metric,Value
+bzip2,CPI,1.7470487314035434
+bzip2,IPC,0.5723938789026339
+bzip2,Total Instructions,100002250
+bzip2,Overall Miss Rate,0.036966437578441494
+bzip2,Read Miss Rate,0.036966437578441494
+bzip2,Write Miss Rate,0.0
+bzip2,Total Misses,720853.0
+bzip2,MPKI for LLC,7.208367811724236
+gcc,CPI,2.382988949759636
+gcc,IPC,0.4196410562880984
+gcc,Total Instructions,100004431
+gcc,Overall Miss Rate,0.1911590848704487
+gcc,Read Miss Rate,0.1911590848704487
+gcc,Write Miss Rate,0.0
+gcc,Total Misses,5219638.0
+gcc,MPKI for LLC,52.194067280878784
+mcf,CPI,7.648565774138486
+mcf,IPC,0.13074346609938609
+mcf,Total Instructions,100000428
+mcf,Overall Miss Rate,0.048483384740353616
+mcf,Read Miss Rate,0.048483384740353616
+mcf,Write Miss Rate,0.0
+mcf,Total Misses,1714559.0
+mcf,MPKI for LLC,17.14551661718888
+hmmer,CPI,0.9727179671596283
+hmmer,IPC,1.028047217961889
+hmmer,Total Instructions,100007577
+hmmer,Overall Miss Rate,0.13694375347580437
+hmmer,Read Miss Rate,0.13694375347580437
+hmmer,Write Miss Rate,0.0
+hmmer,Total Misses,1293031.0
+hmmer,MPKI for LLC,12.929330344639787
+sjeng,CPI,1.1959719108730964
+sjeng,IPC,0.8361400388324916
+sjeng,Total Instructions,100006526
+sjeng,Overall Miss Rate,0.17919463604973554
+sjeng,Read Miss Rate,0.17919463604973554
+sjeng,Write Miss Rate,0.0
+sjeng,Total Misses,5714451.0
+sjeng,MPKI for LLC,57.14078099263242
+libquantum,CPI,1.7547988210879686
+libquantum,IPC,0.5698658945872803
+libquantum,Total Instructions,100003051
+libquantum,Overall Miss Rate,0.01746351381012503
+libquantum,Read Miss Rate,0.01746351381012503
+libquantum,Write Miss Rate,0.0
+libquantum,Total Misses,319446.0
+libquantum,MPKI for LLC,3.1943625399989046
+xalan,CPI,1.0131845702646518
+xalan,IPC,0.9869870005410685
+xalan,Total Instructions,100006900
+xalan,Overall Miss Rate,0.1493961286591751
+xalan,Read Miss Rate,0.1493961286591751
+xalan,Write Miss Rate,0.0
+xalan,Total Misses,4741171.0
+xalan,MPKI for LLC,47.408438817721574
+cactusADM,CPI,1.6950634466721215
+cactusADM,IPC,0.5899484187233679
+cactusADM,Total Instructions,100003275
+cactusADM,Overall Miss Rate,0.9244231052010735
+cactusADM,Read Miss Rate,0.9244231052010735
+cactusADM,Write Miss Rate,0.0
+cactusADM,Total Misses,9989476.0
+cactusADM,MPKI for LLC,99.89148855374987
+namd,CPI,1.1078947756817
+namd,IPC,0.9026127949603236
+namd,Total Instructions,100006464
+namd,Overall Miss Rate,0.30594935087813324
+namd,Read Miss Rate,0.30594935087813324
+namd,Write Miss Rate,0.0
+namd,Total Misses,7518366.0
+namd,MPKI for LLC,75.17880044233941
+soplex,CPI,2.994269216075067
+soplex,IPC,0.3339713057968832
+soplex,Total Instructions,100000455
+soplex,Overall Miss Rate,0.05508066453539601
+soplex,Read Miss Rate,0.05508066453539601
+soplex,Write Miss Rate,0.0
+soplex,Total Misses,1418063.0
+soplex,MPKI for LLC,14.180565478427074
+lbm,CPI,1.6448262875093689
+lbm,IPC,0.6079669370521925
+lbm,Total Instructions,100002049
+lbm,Overall Miss Rate,0.29611015715150674
+lbm,Read Miss Rate,0.29611015715150674
+lbm,Write Miss Rate,0.0
+lbm,Total Misses,2731875.0
+lbm,MPKI for LLC,27.31819025028177
+
+
+
+Mean CPI, 2.1961209500568426
+Mean IPC, 0.6343925463405103
+Mean Total Instructions, 100003946.0
+Mean Overall Miss Rate, 0.21283365608638116
+Mean Read Miss Rate, 0.21283365608638116
+Mean Write Miss Rate, 0.0
+Mean Total Misses, 3761902.6363636362
+Mean MPKI for LLC, 37.6172644663257
+
+
+
+
+
+

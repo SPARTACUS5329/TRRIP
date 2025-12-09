@@ -1,0 +1,257 @@
+[H] Starting zsim, built Sat Dec  6 01:16:53 CST 2025 (rev no git repo)
+[H] Creating global segment, 1024 MBs
+[H] Global segment shmid = 12222505
+[H] Deadlock detection ON
+[S 0] Started instance
+[S 0] Started RR scheduler, quantum=10000 phases
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+[S 0] mem-0: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-0: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-1: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-1: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-2: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-2: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-3: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-3: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] Hierarchy: [ l1i-0 l1d-0 ] -> l2-0
+[S 0] Hierarchy: [ l1i-1 l1d-1 ] -> l2-1
+[S 0] Hierarchy: [ l1i-2 l1d-2 ] -> l2-2
+[S 0] Hierarchy: [ l1i-3 l1d-3 ] -> l2-3
+[S 0] Hierarchy: [ l2-0 l2-1 l2-2 l2-3 ] -> l3-0b0..l3-0b3
+[S 0] PC profile will be written to: pc_profile.txt
+[S 0] Initialized system
+[S 0] [SimInit] No temperature profile provided
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/x264_8c_simlarge/zsim.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 147 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/x264_8c_simlarge/zsim-ev.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 19 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/x264_8c_simlarge/zsim-cmp.h5
+[S 0] HDF5 backend: Created table, 3160 bytes/record, 1 records/write
+[S 0] Initialization complete
+[H] Attached to global heap
+[S 0] Started process, PID 1023189
+[S 0] procMask: 0x0
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 0
+[S 0] vDSO info initialized
+[S 0] FF thread 0 starting
+[S 0] FF control Thread TID 1023303
+[S 0] Started scheduler watchdog thread
+[S 0] Started contention simulation thread 0
+PARSEC Benchmark Suite Version 2.1
+[HOOKS] PARSEC Hooks Version 1.2
+yuv4mpeg: 640x360@25/1fps, 0:0
+[HOOKS] Entering ROI
+[S 0] ROI_BEGIN, exiting fast-forward
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 1
+[S 0] Thread 0 starting
+[S 0] Thread 4 starting
+[S 0] Thread 4 finished
+[S 0] Thread 5 starting
+[S 0] Thread 6 starting
+[S 0] Thread 6 finished
+[S 0] Thread 7 starting
+[S 0] Thread 8 starting
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/7] futex (202) @ 0x4d36c2
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x4d36c2 | arg0 0x89108c arg1 0x80
+[S 0] Thread 8 finished
+[S 0] Thread 9 starting
+[S 0] Thread 10 starting
+[S 0] Thread 10 finished
+[S 0] Thread 11 starting
+[S 0] Thread 12 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 12 timed out
+[S 0] Thread 12 finished
+[S 0] Thread 13 starting
+[S 0] Thread 14 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 14 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] Thread 14 finished
+[S 0] Thread 15 starting
+[S 0] Thread 16 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 16 timed out
+[S 0] Thread 16 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] Thread 17 starting
+[S 0] Thread 18 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 17 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 18 timed out
+[S 0] Thread 18 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] Thread 19 starting
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/0] futex (202) @ 0x4d27a2
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x4d27a2 | arg0 0x7fffe1f6b9d0 arg1 0x0
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 17 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 17 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 17 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 19 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] Thread 5 finished
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 0 timed out
+[S 0] Thread 20 starting
+[S 0] Thread 7 finished
+[S 0] Thread 21 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] Thread 9 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 20 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 21 timed out
+[S 0] Thread 20 finished
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] Thread 22 starting
+[S 0] Time slice ended, context-switched 2 threads, runQueue size 0, available 2
+[S 0]  State:  19r 17r  0r 11r
+[S 0] WARN: waitUntilQueued for pid 0 tid 22 timed out
+[S 0] Thread 22 finished
+[S 0] Thread 23 starting
+[S 0] Thread 24 starting
+[S 0] Thread 25 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 21 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 23 timed out
+[S 0] Thread 11 finished
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] WARN: waitUntilQueued for pid 0 tid 24 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 13 timed out
+[S 0] Thread 24 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 25 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 21 timed out
+[S 0] Thread 26 starting
+[S 0] Thread 27 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 15 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 26 timed out
+[S 0] Thread 13 finished
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] Thread 26 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 19 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 27 timed out
+[S 0] Thread 28 starting
+[S 0] Thread 29 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 23 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 28 timed out
+[S 0] Thread 28 finished
+[S 0] WARN: waitUntilQueued for pid 0 tid 29 timed out
+[S 0] Thread 15 finished
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] WARN: waitUntilQueued for pid 0 tid 25 timed out
+[S 0] Thread 30 starting
+[S 0] Thread 31 starting
+[S 0] WARN: waitUntilQueued for pid 0 tid 30 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 31 timed out
+[S 0] Thread 30 finished
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/23] futex (202) @ 0x4d3f3a
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x4d3f3a | arg0 0xb50c90 arg1 0x80
+[S 0] WARN: waitUntilQueued for pid 0 tid 25 timed out
+[S 0] Time slice ended, context-switched 2 threads, runQueue size 0, available 2
+[S 0]  State:  23r 25r 21r 17r
+[S 0] WARN: waitUntilQueued for pid 0 tid 27 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 27 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 25 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 19 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 21 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 27 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 19 timed out
+[S 0] Thread 17 finished
+[S 0] Failed assertion on build/opt/scheduler.cpp:346 'unmatchedFutexWakeups <= maxAllowedFutexWakeups' (with '1 <= 0')
+[S 0] [19] Internal exception detected:
+[S 0] [19]  Code: 1
+[S 0] [19]  Address: 0x7ffff6fa11b4
+[S 0] [19]  Description: Exception Code: ACCESS_INVALID_ADDRESS. Exception Address = 0x7ffff6fa11b4. Access Type: UNKNOWN. Access Address = 0x000000000
+[S 0] [19]  Caused by invalid access to address 0x0
+[S 0] [19] Backtrace (11/40 max frames)
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:1394 / InternalExceptionHandler(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::PHYSICAL_CONTEXT*, void*)
+[S 0] [19]  :? / LEVEL_PINCLIENT::IEH_CALLBACKS::NotifyInternalException(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::CONTEXT*)
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL19InternalHandlerSyncEiPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTEPPKNS_14SCT_ATTRIBUTESEPNS_5PCTXTEPj+0x444) [0x3043a9454]
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL20HandlePhysicalSignalEPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTE+0x124) [0x3043aa1f4]
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN5PINVM28SIGNAL_DETAILS_LINUX_INTEL6415InternalHandlerEiPN7BARECRT8SIGXINFOEPv+0xe8) [0x304438c88]
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(BARECRT_SigReturnRt+0) [0x30446603c]
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/scheduler.cpp:346 (discriminator 13) / Scheduler::futexWakeJoin(Scheduler::ThreadInfo*)
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/scheduler.h:288 / Scheduler::join(unsigned int, unsigned int)
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:125 (discriminator 2) / Join(unsigned int)
+[S 0] [19]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:224 / JoinAndBasicBlock(unsigned int, unsigned long, BblInfo*)
+[S 0] [19]  [0x7fffe507e408]
+C: Tool (or Pin) caused signal 11 at PC 0x7ffff6fa11b4
+[H] Child 1023189 done
+[H] Panic on build/opt/zsim_harness.cpp:123: Child 1023189 (idx 0) exit was anomalous, killing simulation

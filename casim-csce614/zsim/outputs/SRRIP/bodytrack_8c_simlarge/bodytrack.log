@@ -1,0 +1,201 @@
+[H] Starting zsim, built Sat Dec  6 01:16:53 CST 2025 (rev no git repo)
+[H] Creating global segment, 1024 MBs
+[H] Global segment shmid = 11960374
+[H] Deadlock detection ON
+[S 0] Started instance
+[S 0] Started RR scheduler, quantum=10000 phases
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+[S 0] mem-0: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-0: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-1: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-1: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-2: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-2: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-3: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-3: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] Hierarchy: [ l1i-0 l1d-0 ] -> l2-0
+[S 0] Hierarchy: [ l1i-1 l1d-1 ] -> l2-1
+[S 0] Hierarchy: [ l1i-2 l1d-2 ] -> l2-2
+[S 0] Hierarchy: [ l1i-3 l1d-3 ] -> l2-3
+[S 0] Hierarchy: [ l2-0 l2-1 l2-2 l2-3 ] -> l3-0b0..l3-0b3
+[S 0] PC profile will be written to: pc_profile.txt
+[S 0] Initialized system
+[S 0] [SimInit] No temperature profile provided
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/bodytrack_8c_simlarge/zsim.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 147 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/bodytrack_8c_simlarge/zsim-ev.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 19 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/bodytrack_8c_simlarge/zsim-cmp.h5
+[S 0] HDF5 backend: Created table, 3160 bytes/record, 1 records/write
+[S 0] Initialization complete
+[H] Attached to global heap
+[S 0] Started process, PID 4123220
+[S 0] procMask: 0x0
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 0
+[S 0] vDSO info initialized
+[S 0] FF thread 0 starting
+[S 0] FF control Thread TID 4123225
+[S 0] Started contention simulation thread 0
+[S 0] Started scheduler watchdog thread
+PARSEC Benchmark Suite Version 2.1
+[HOOKS] PARSEC Hooks Version 1.2
+Threading with Posix Threads
+Number of threads : 8
+[S 0] FF thread 4 starting
+[S 0] FF thread 5 starting
+[S 0] FF thread 6 starting
+[S 0] FF thread 7 starting
+[S 0] FF thread 8 starting
+[S 0] FF thread 9 starting
+[S 0] FF thread 10 starting
+[S 0] FF thread 11 starting
+[S 0] FF thread 12 starting
+Using dataset : /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/benchmarks/parsec-2.1/inputs/bodytrack/sequenceB_4/
+4000 particles with 5 annealing layers
+
+[HOOKS] Entering ROI
+[S 0] ROI_BEGIN, exiting fast-forward
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 1
+[S 0] Thread 0 starting
+[S 0] Thread 12 starting
+[ZSIM-HOOKS] ROI begin
+Processing frame 0
+[S 0] Thread 4 starting
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] Thread 7 starting
+[S 0] Thread 6 starting
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/4] futex (202) @ 0x485f7a
+[S 0]  [0/0] futex (202) @ 0x4860d8
+[S 0]  [0/7] futex (202) @ 0x4860d8
+[S 0] Thread 10 starting
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/0] futex (202) @ 0x4859fa
+[S 0]  [0/7] futex (202) @ 0x4859fa
+[S 0]  [0/6] futex (202) @ 0x4859fa
+[S 0] Thread 8 starting
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/7] futex (202) @ 0x4859fa
+[S 0]  [0/6] futex (202) @ 0x4859fa
+[S 0]  [0/10] futex (202) @ 0x4860d8
+[S 0] Thread 9 starting
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/6] futex (202) @ 0x4859fa
+[S 0]  [0/10] futex (202) @ 0x4860d8
+[S 0]  [0/8] futex (202) @ 0x4860d8
+[S 0] Thread 11 starting
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/10] futex (202) @ 0x4859fa
+[S 0]  [0/8] futex (202) @ 0x4859fa
+[S 0]  [0/9] futex (202) @ 0x4859fa
+[S 0] Thread 5 starting
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/8] futex (202) @ 0x4859fa
+[S 0]  [0/9] futex (202) @ 0x4859fa
+[S 0]  [0/11] futex (202) @ 0x4860d8
+[S 0] Detected possible stall due to fake leaves (3 current)
+[S 0]  [0/9] futex (202) @ 0x4859fa
+[S 0]  [0/11] futex (202) @ 0x4860d8
+[S 0]  [0/5] futex (202) @ 0x4859fa
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] Thread 12 finished
+[S 0] Detected possible stall due to fake leaves (2 current)
+[S 0]  [0/11] futex (202) @ 0x4859fa
+[S 0]  [0/5] futex (202) @ 0x4859fa
+[S 0] Detected possible stall due to fake leaves (2 current)
+[S 0]  [0/5] futex (202) @ 0x4859fa
+[S 0]  [0/8] futex (202) @ 0x4859fa
+[S 0] Detected possible stall due to fake leaves (2 current)
+[S 0]  [0/8] futex (202) @ 0x4859fa
+[S 0]  [0/7] futex (202) @ 0x4859fa
+[S 0] Detected possible stall due to fake leaves (2 current)
+[S 0]  [0/7] futex (202) @ 0x4859fa
+[S 0]  [0/10] futex (202) @ 0x4859fa
+[S 0] Detected possible stall due to fake leaves (2 current)
+[S 0]  [0/10] futex (202) @ 0x4859fa
+[S 0]  [0/9] futex (202) @ 0x4859fa
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/9] futex (202) @ 0x4859fa
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x4859fa | arg0 0x834cf0 arg1 0x80
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] [6] Internal exception detected:
+[S 0] [6]  Code: 1
+[S 0] [6]  Address: 0x7ffff6f4ea5c
+[S 0] [6]  Description: Exception Code: ACCESS_INVALID_ADDRESS. Exception Address = 0x7ffff6f4ea5c. Access Type: UNKNOWN. Access Address = 0x7fffdad2ca00
+[S 0] [6]  Caused by invalid access to address 0x7fffdad2ca00
+[S 0] [6] Backtrace (11/40 max frames)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/zsim.cpp:1394 / InternalExceptionHandler(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::PHYSICAL_CONTEXT*, void*)
+[S 0] [6]  :? / LEVEL_PINCLIENT::IEH_CALLBACKS::NotifyInternalException(unsigned int, LEVEL_BASE::EXCEPTION_INFO*, LEVEL_VM::CONTEXT*)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL19InternalHandlerSyncEiPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTEPPKNS_14SCT_ATTRIBUTESEPNS_5PCTXTEPj+0x444) [0x3043a9454]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN8LEVEL_VM12SIGNALS_IMPL20HandlePhysicalSignalEPN7BARECRT8SIGXINFOEPN5PINVM11ISIGCONTEXTE+0x124) [0x3043aa1f4]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(_ZN5PINVM28SIGNAL_DETAILS_LINUX_INTEL6415InternalHandlerEiPN7BARECRT8SIGXINFOEPv+0xe8) [0x304438c88]
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/tools/pin-2.14-71313-gcc.4.4.7-linux/intel64/bin/pinbin(BARECRT_SigReturnRt+0) [0x30446603c]
+[S 0] [6]  /usr/include/c++/11/bits/hashtable.h:1833 / std::_Hashtable<unsigned long, std::pair<unsigned long const, unsigned long>, std::allocator<std::pair<unsigned long const, unsigned long> >, std::__detail::_Select1st, std::equal_to<unsigned long>, std::hash<unsigned long>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_find_before_node(unsigned long, unsigned long const&, unsigned long) const
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/cache.cpp:68 / Cache::access(MemReq&)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/filter_cache.h:138 / FilterCache::replace(unsigned long, unsigned int, bool, unsigned long)
+[S 0] [6]  /home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/zsim/build/opt/ooo_core.cpp:552 / OOOCore::BblFunc(unsigned int, unsigned long, BblInfo*)
+[S 0] [6]  [0x7fffe4f9f649]
+C: Tool (or Pin) caused signal 11 at PC 0x7ffff6f4ea5c
+[H] Child 4123220 done
+[H] Panic on build/opt/zsim_harness.cpp:123: Child 4123220 (idx 0) exit was anomalous, killing simulation

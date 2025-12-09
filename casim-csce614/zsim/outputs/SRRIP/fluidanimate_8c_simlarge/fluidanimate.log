@@ -1,0 +1,280 @@
+[H] Starting zsim, built Sat Dec  6 01:16:53 CST 2025 (rev no git repo)
+[H] Creating global segment, 1024 MBs
+[H] Global segment shmid = 12025904
+[H] Deadlock detection ON
+[S 0] Started instance
+[S 0] Started RR scheduler, quantum=10000 phases
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 2048
+ASSOC = 8-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 64
+ASSOC = 1-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+-----
+NUM LINES = 1024
+ASSOC = 4-----
+[S 0] mem-0: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-0: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-1: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-1: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-2: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-2: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] mem-3: domain 0, 4 ranks/ch 8 banks/rank, tech DDR3-1333-CL10, boundLat 90 rd / 40 wr
+[S 0] mem-3: Address mapping rank:col:bank row 63:15 col 12:3 rank 14:13 bank 2:0
+[S 0] Hierarchy: [ l1i-0 l1d-0 ] -> l2-0
+[S 0] Hierarchy: [ l1i-1 l1d-1 ] -> l2-1
+[S 0] Hierarchy: [ l1i-2 l1d-2 ] -> l2-2
+[S 0] Hierarchy: [ l1i-3 l1d-3 ] -> l2-3
+[S 0] Hierarchy: [ l2-0 l2-1 l2-2 l2-3 ] -> l3-0b0..l3-0b3
+[S 0] PC profile will be written to: pc_profile.txt
+[S 0] Initialized system
+[S 0] [SimInit] No temperature profile provided
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/fluidanimate_8c_simlarge/zsim.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 147 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/fluidanimate_8c_simlarge/zsim-ev.h5
+[S 0] HDF5 backend: Created table, 7144 bytes/record, 19 records/write
+[S 0] HDF5 backend: Opening ./outputs/SRRIP/fluidanimate_8c_simlarge/zsim-cmp.h5
+[S 0] HDF5 backend: Created table, 3160 bytes/record, 1 records/write
+[S 0] Initialization complete
+[H] Attached to global heap
+[S 0] Started process, PID 300761
+[S 0] procMask: 0x0
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 0
+[S 0] vDSO info initialized
+[S 0] FF thread 0 starting
+[S 0] FF control Thread TID 300880
+[S 0] Started contention simulation thread 0
+[S 0] Started scheduler watchdog thread
+PARSEC Benchmark Suite Version 2.1
+[HOOKS] PARSEC Hooks Version 1.2
+Loading file "/home/grads/a/adityakovilur/CSCE_614/Term-Project-45---Repository/casim-csce614/benchmarks/parsec-2.1/inputs/fluidanimate/in_300K.fluid"...
+Number of cells: 135424
+Number of particles: 305809 (0 skipped)
+[HOOKS] Entering ROI
+[S 0] ROI_BEGIN, exiting fast-forward
+[S 0] [0] Adjusting clocks, domain 0, de-ffwd 1
+[S 0] Thread 0 starting
+[S 0] Thread 4 starting
+[S 0] Thread 5 starting
+[S 0] Thread 6 starting
+[S 0] Thread 7 starting
+[S 0] Thread 8 starting
+[S 0] Thread 9 starting
+[S 0] Thread 10 starting
+[S 0] Thread 11 starting
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/0] futex (202) @ 0x470612
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x470612 | arg0 0x7fffd6ea69d0 arg1 0x0
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/7] futex (202) @ 0x471612
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x471612 | arg0 0x78ef0c arg1 0x80
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] Time slice ended, context-switched 2 threads, runQueue size 0, available 2
+[S 0]  State:   4r  5r  8r 11r
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] Detected possible stall due to fake leaves (1 current)
+[S 0]  [0/6] futex (202) @ 0x471e8a
+[S 0] Blacklisting from future fake leaves: [0] futex @ 0x471e8a | arg0 0x78eee0 arg1 0x80
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] Time slice ended, context-switched 4 threads, runQueue size 0, available 0
+[S 0]  State:  11r  9r  4r  7r
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] Time slice ended, context-switched 3 threads, runQueue size 0, available 1
+[S 0]  State:   7r  8r 11r  5r
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: Futex wake matching failed (1/1) (external/ff waiters?)
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] Time slice ended, context-switched 3 threads, runQueue size 0, available 1
+[S 0]  State:   6r  8r 11r 10r
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: Futex wake matching failed (0/1) (external/ff waiters?)
+[S 0] WARN: External futex wakes? (0/0)
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[H] WARN: Stalled for 20 secs so far
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] Time slice ended, context-switched 4 threads, runQueue size 0, available 0
+[S 0]  State:   9r  8r  4r  5r
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] Time slice ended, context-switched 1 threads, runQueue size 0, available 3
+[S 0]  State:  11r  8r  4r  9r
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] Time slice ended, context-switched 1 threads, runQueue size 0, available 3
+[S 0]  State:  10r 11r  9r  8r
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 4 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 8 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 5 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 7 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 10 timed out
+[S 0] Time slice ended, context-switched 4 threads, runQueue size 0, available 0
+[S 0]  State:   8r  5r 10r  7r
+[S 0] WARN: waitUntilQueued for pid 0 tid 9 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 6 timed out
+[S 0] WARN: waitUntilQueued for pid 0 tid 11 timed out
+[S 0] Max total (aggregate) instructions reached (5000021373)
+[S 0] Termination condition met, exiting
+[S 0] Termination condition met, exiting
+[S 0] Dumping termination stats
+[S 0] Terminating scheduler watchdog thread
+[S 0] Terminating FF control thread
+[S 0] Dumping instruction fetch profile with 391 unique addresses to pc_profile.txt
+[S 0] Instruction fetch profile dumped to pc_profile.txt
+[H] Child 300761 done
+[H] All children done, exiting
